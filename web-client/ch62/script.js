@@ -1,1 +1,1 @@
-imadoo
+alert('XSS !')
